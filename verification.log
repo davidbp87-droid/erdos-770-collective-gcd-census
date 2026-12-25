@@ -1,0 +1,9 @@
+direct n<=3000 (h<=60) checked=2091 mismatches 0
+h(86)= (5, 3) expected 5, P=3
+h(4044)= (17, 13) expected 17, P=13
+h=3 count n=2..100000 39354 expected 39354 (39355 incl n=1)
+h=3 count n=2..10000 4088 expected 4088 (4089 incl n=1)
+random sample direct check: 274 values, mismatches 0
+negative control: h+2 accepted in 0 of 5 cases (must be 0)
+minimality spot failures 0
+VERIFY770 OK
