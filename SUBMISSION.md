@@ -7,8 +7,7 @@
 **Outcome class:** PARTIAL (finite advance). This does not solve Erdős
 Problem #770 and is not eligible for any prize (the problem carries no
 prize).
-**Proposed repository:** `erdos-770-collective-gcd-census`
-(publication pending; not yet pushed).
+**Repository:** https://github.com/davidbp87-droid/erdos-770-collective-gcd-census
 
 ## Result
 
